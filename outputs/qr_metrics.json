@@ -1,0 +1,37 @@
+{
+  "scene_logistique": {
+    "frames_avec_qr": 300,
+    "decodage_brut_sur_trame": 159,
+    "quad_detecte": 195,
+    "decodage_apres_redressement": 195,
+    "decodage_redresse_otsu": 195,
+    "decodage_redresse_adaptatif": 195
+  },
+  "qr_synthetique": {
+    "n_images": 36,
+    "nette": {
+      "n": 12,
+      "brut": 12,
+      "otsu_global": 12,
+      "adaptatif": 12
+    },
+    "floue_bruitee": {
+      "n": 12,
+      "brut": 12,
+      "otsu_global": 12,
+      "adaptatif": 12
+    },
+    "ombre": {
+      "n": 12,
+      "brut": 12,
+      "otsu_global": 0,
+      "adaptatif": 12
+    },
+    "total": {
+      "n": 36,
+      "brut": 36,
+      "otsu_global": 24,
+      "adaptatif": 36
+    }
+  }
+}

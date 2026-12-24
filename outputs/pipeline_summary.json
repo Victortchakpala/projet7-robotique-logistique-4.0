@@ -1,0 +1,120 @@
+{
+  "project": "Projet 7 - Robotique Logistique, Navigation AGV & Pick-and-Place 4.0",
+  "frames": 300,
+  "video_fps": 15,
+  "avg_module_ms": {
+    "M1": 2.58,
+    "M2": 1.8,
+    "M3": 33.27,
+    "M4": 23.69,
+    "M5": 4.86,
+    "M6": 14.39
+  },
+  "avg_total_ms": 80.59,
+  "avg_fps": 12.4,
+  "wall_time_s": 25.9,
+  "emergency_frames": [
+    127,
+    246
+  ],
+  "n_emergency_frames": 120,
+  "qr_metrics": {
+    "scene_logistique": {
+      "frames_avec_qr": 300,
+      "decodage_brut_sur_trame": 159,
+      "quad_detecte": 195,
+      "decodage_apres_redressement": 195,
+      "decodage_redresse_otsu": 195,
+      "decodage_redresse_adaptatif": 195
+    },
+    "qr_synthetique": {
+      "n_images": 36,
+      "nette": {
+        "n": 12,
+        "brut": 12,
+        "otsu_global": 12,
+        "adaptatif": 12
+      },
+      "floue_bruitee": {
+        "n": 12,
+        "brut": 12,
+        "otsu_global": 12,
+        "adaptatif": 12
+      },
+      "ombre": {
+        "n": 12,
+        "brut": 12,
+        "otsu_global": 0,
+        "adaptatif": 12
+      },
+      "total": {
+        "n": 36,
+        "brut": 36,
+        "otsu_global": 24,
+        "adaptatif": 36
+      }
+    }
+  },
+  "m5": {
+    "hog_accuracy": 1.0,
+    "hog_f1": 1.0,
+    "bovw_accuracy": 0.9917,
+    "bovw_f1": 0.9917
+  },
+  "bin_objects": [
+    {
+      "instance": 0,
+      "gt_class": 7,
+      "cx": 212.7,
+      "cy": 338.7,
+      "theta_deg": 57.1,
+      "theta_rad": 0.9962,
+      "rect_w": 29.1,
+      "rect_h": 55.5,
+      "rect_angle": -29.1,
+      "area": 1375,
+      "class_hog": 8,
+      "conf_hog": 0.4087,
+      "class_bovw": 7,
+      "conf_bovw": 0.3878,
+      "score": 15.155,
+      "priority": false
+    },
+    {
+      "instance": 1,
+      "gt_class": 2,
+      "cx": 83.6,
+      "cy": 342.5,
+      "theta_deg": 27.1,
+      "theta_rad": 0.473,
+      "rect_w": 53.0,
+      "rect_h": 56.0,
+      "rect_angle": -90.0,
+      "area": 2403,
+      "class_hog": 2,
+      "conf_hog": 0.4445,
+      "class_bovw": 2,
+      "conf_bovw": 0.275,
+      "score": 21.79,
+      "priority": true
+    },
+    {
+      "instance": 2,
+      "gt_class": 4,
+      "cx": 152.7,
+      "cy": 342.4,
+      "theta_deg": 23.8,
+      "theta_rad": 0.4155,
+      "rect_w": 36.1,
+      "rect_h": 55.3,
+      "rect_angle": -64.7,
+      "area": 1499,
+      "class_hog": 4,
+      "conf_hog": 0.1794,
+      "class_bovw": 4,
+      "conf_bovw": 0.2678,
+      "score": 6.946,
+      "priority": false
+    }
+  ]
+}

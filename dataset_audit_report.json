@@ -1,0 +1,127 @@
+{
+    "generated_by": "audit_dataset.py",
+    "project": "Projet 7 - Robotique Logistique (M1-M6)",
+    "coil100": {
+        "project_id": 7,
+        "official_dataset": "COIL-100 (Columbia Object Image Library)",
+        "total_images_verified": 7200,
+        "total_videos_verified": 0,
+        "sample_resolution_WxHxC": [
+            128,
+            128,
+            3
+        ],
+        "global_luminance_mean_uint8": 64.52,
+        "global_contrast_std_uint8": 9.4,
+        "cryptographic_witnesses": [
+            {
+                "file": "obj100__0.png",
+                "sha256_prefix": "b96b307aa87363cd"
+            },
+            {
+                "file": "obj11__0.png",
+                "sha256_prefix": "cf2d6675dcd33408"
+            },
+            {
+                "file": "obj13__0.png",
+                "sha256_prefix": "1b576ef5c95ce033"
+            },
+            {
+                "file": "obj15__0.png",
+                "sha256_prefix": "cb980b12b5eba7fc"
+            },
+            {
+                "file": "obj17__0.png",
+                "sha256_prefix": "fad2cfbbd0ac3695"
+            }
+        ],
+        "subset_10_classes": {
+            "classes_expected": 10,
+            "angles_per_class": 72,
+            "images_per_class": {
+                "obj1": 72,
+                "obj2": 72,
+                "obj3": 72,
+                "obj4": 72,
+                "obj5": 72,
+                "obj6": 72,
+                "obj7": 72,
+                "obj8": 72,
+                "obj9": 72,
+                "obj10": 72
+            },
+            "complete": true
+        },
+        "total_raw_images": 7200
+    },
+    "tum_rgbd": {
+        "project_id": 7,
+        "official_dataset": "TUM RGB-D Benchmark freiburg1_desk",
+        "total_images_verified": 613,
+        "total_videos_verified": 0,
+        "sample_resolution_WxHxC": [
+            640,
+            480,
+            3
+        ],
+        "global_luminance_mean_uint8": 136.96,
+        "global_contrast_std_uint8": 8.86,
+        "cryptographic_witnesses": [
+            {
+                "file": "1305031452.791720.png",
+                "sha256_prefix": "5dbdd530cd1165fc"
+            },
+            {
+                "file": "1305031453.191726.png",
+                "sha256_prefix": "0cb96ce54641fbc0"
+            },
+            {
+                "file": "1305031453.591640.png",
+                "sha256_prefix": "474ce9ee8ef5515f"
+            },
+            {
+                "file": "1305031453.991624.png",
+                "sha256_prefix": "0fd32e6270c428f5"
+            },
+            {
+                "file": "1305031454.391677.png",
+                "sha256_prefix": "ee9287e809be9b8d"
+            }
+        ]
+    },
+    "qr_synth": {
+        "project_id": 7,
+        "official_dataset": "Etiquettes QR logistiques (generees cv2.QRCodeEncoder)",
+        "total_images_verified": 36,
+        "total_videos_verified": 0,
+        "sample_resolution_WxHxC": [
+            234,
+            234,
+            3
+        ],
+        "global_luminance_mean_uint8": 197.56,
+        "global_contrast_std_uint8": 4.52,
+        "cryptographic_witnesses": [
+            {
+                "file": "qr_00_v0.png",
+                "sha256_prefix": "4fd976b0075420cd"
+            },
+            {
+                "file": "qr_00_v1.png",
+                "sha256_prefix": "4c8a193922599fd1"
+            },
+            {
+                "file": "qr_00_v2.png",
+                "sha256_prefix": "c21c1a2800419825"
+            },
+            {
+                "file": "qr_01_v0.png",
+                "sha256_prefix": "5fc8378885c86e4d"
+            },
+            {
+                "file": "qr_01_v1.png",
+                "sha256_prefix": "d5cc88aff8980dd0"
+            }
+        ]
+    }
+}

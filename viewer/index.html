@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Projet 7 — Robotique Logistique 4.0 · Visualisation 3D</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./vendor/three.module.js",
+        "three/addons/controls/OrbitControls.js": "./vendor/OrbitControls.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="app">
+    <canvas id="scene"></canvas>
+
+    <header id="topbar">
+      <div class="brand">
+        <span class="logo">P7</span>
+        <div>
+          <h1 id="title">Projet 7 — Robotique Logistique 4.0</h1>
+          <p id="subtitle">Cellule AGV · guidage Hough · QR · Bin-Picking · zone MOG2</p>
+        </div>
+      </div>
+      <div class="chips">
+        <span class="chip">COIL-100</span>
+        <span class="chip">TUM RGB-D</span>
+        <span class="chip">QR synthétiques</span>
+        <span class="chip accent">Pipeline M1 → M6</span>
+      </div>
+    </header>
+
+    <aside id="leftPanel" class="panel">
+      <h2>Profilage du pipeline</h2>
+      <div id="timingBars"></div>
+      <div class="kpiRow">
+        <div class="kpi"><span id="totalMs">—</span><small>ms / trame</small></div>
+        <div class="kpi"><span id="avgFps">—</span><small>FPS moyen</small></div>
+        <div class="kpi"><span id="frameCount">—</span><small>trames</small></div>
+      </div>
+      <h2 class="mt">Module 5 · COIL-100</h2>
+      <div class="metricGrid" id="m5Metrics"></div>
+      <div class="btnRow">
+        <button id="btnConfHog">Confusion HOG</button>
+        <button id="btnConfBovw">Confusion BoVW</button>
+      </div>
+    </aside>
+
+    <aside id="rightPanel" class="panel">
+      <h2>État temps réel</h2>
+      <div class="liveGrid">
+        <div><small>Guidage AGV Δx</small><b id="liveDx">—</b></div>
+        <div><small>Erreur de cap Δψ</small><b id="liveDpsi">—</b></div>
+        <div><small>Entropie (M1)</small><b id="liveEntropy">—</b></div>
+        <div><small>Flot optique</small><b id="liveFlow">—</b></div>
+      </div>
+      <div class="qrBox">
+        <div class="qrHead"><span>Étiquette QR</span><b id="liveQr">—</b></div>
+        <div class="qrStatus"><span id="qrRaw" class="tag">brut —</span><span id="qrRect" class="tag good">redressé + adaptatif —</span></div>
+      </div>
+      <div class="zoneBox" id="zoneBox">
+        <div class="zoneHead"><span>Zone d'exclusion (MOG2)</span><b id="liveZoneState">SÛR</b></div>
+        <div class="zoneBar"><div id="zoneBarFill"></div></div>
+        <small id="liveZonePx">0 px dans la zone</small>
+      </div>
+      <h2 class="mt">Bin-Picking · prédictions SVM</h2>
+      <div id="binList"></div>
+      <div class="btnRow">
+        <button id="btnPlanche">Planche M1 → M6</button>
+        <button id="btnAnnot">Image annotée</button>
+      </div>
+    </aside>
+
+    <div id="emergencyBanner">⚠ ARRÊT D'URGENCE — INTRUSION DANS LA ZONE D'EXCLUSION</div>
+
+    <footer id="bottombar">
+      <div class="transport">
+        <button id="btnPlay" class="primary">⏸ Pause</button>
+        <input id="timeline" type="range" min="0" max="299" value="0" />
+        <span id="frameLabel">Trame 0</span>
+        <select id="speed">
+          <option value="0.5">0.5×</option>
+          <option value="1" selected>1×</option>
+          <option value="2">2×</option>
+        </select>
+        <button id="btnPanels" title="Afficher / masquer les panneaux">Panneaux</button>
+      </div>
+      <div class="toggles">
+        <label><input type="checkbox" data-layer="agv" checked /> AGV &amp; guidage</label>
+        <label><input type="checkbox" data-layer="conveyor" checked /> Convoyeur &amp; QR</label>
+        <label><input type="checkbox" data-layer="bin" checked /> Bac de tri</label>
+        <label><input type="checkbox" data-layer="safety" checked /> Zone sécurité</label>
+        <label><input type="checkbox" data-layer="labels" checked /> Étiquettes 3D</label>
+        <span class="sep"></span>
+        <button data-cam="global">Vue globale</button>
+        <button data-cam="agv">AGV</button>
+        <button data-cam="conveyor">Convoyeur</button>
+        <button data-cam="bin">Bac de tri</button>
+        <button data-cam="zone">Zone</button>
+        <button id="btnRotate">Rotation auto</button>
+      </div>
+    </footer>
+
+    <div id="modal" class="hidden">
+      <div class="modalContent">
+        <button id="modalClose">✕</button>
+        <img id="modalImg" alt="sortie pipeline" />
+        <p id="modalCaption"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="./data.js"></script>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

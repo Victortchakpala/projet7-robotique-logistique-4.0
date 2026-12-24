@@ -1,0 +1,20 @@
+# Environnement Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Données volumineuses
+datasets/
+models/
+outputs/*.mp4
+outputs/*.png
+outputs/*.pdf
+outputs/*.joblib
+
+# Rapports PDF (gros binaires)
+Rapport_Projet7*.pdf
+
+# Editeur
+.vscode/
+.idea/
